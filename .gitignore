@@ -1,0 +1,16 @@
+# Compiled bytecode and classes
+bin/
+*.class
+
+# Persistent database and CSV data files
+data/
+backups/
+
+# Generated statements and reports
+docs/statement_*.txt
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
+.DS_Store
